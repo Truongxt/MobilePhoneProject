@@ -1,0 +1,24 @@
+[submodule "infra-docker"]
+	path = infra-docker
+	url = https://github.com/Truongxt/infra-docker
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/Truongxt/user-service
+[submodule "product-service"]
+	path = product-service
+	url = https://github.com/Truongxt/product-service
+[submodule "order-service"]
+	path = order-service
+	url = https://github.com/Truongxt/order-service
+[submodule "payment-service"]
+	path = payment-service
+	url = https://github.com/Truongxt/payment-service
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/Truongxt/api-gateway
+[submodule "eureka-server"]
+	path = eureka-server
+	url = https://github.com/Truongxt/eureka-server
+[submodule "frontend-client"]
+	path = frontend-client
+	url = https://github.com/Truongxt/frontend-client
